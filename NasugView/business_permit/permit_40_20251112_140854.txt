@@ -1,0 +1,121 @@
+OCR RESULTS
+===========
+
+File: ocr_results_2025-11-12T13-08-55-984Z.txt
+Processed on: 11/12/2025, 9:08:55 PM
+Success: true
+Confidence: 0.85
+
+PROCESSING METHOD:
+------------------
+Direct ML Kit Recognition (No Preprocessing)
+
+EXTRACTED BUSINESS INFORMATION:
+------------------------------
+Owner Name: Muniipal Myor
+Business Name: To whom it may concern,
+Address: BUSINESS ADDRESS
+Business Id No: Business ID No.
+Valid
+Business Tin: 420-560-891-00000
+Business Permit No: Business Permit No.
+50
+Date Issued: 2025-03-20
+Valid Until: 2025-12-31
+
+RAW OCR TEXT:
+=============
+CALATAGAN
+2025
+To whom it may concern,
+OWNERS NAME
+BUSINESS NAME
+BUSINESS ADDRESS
+Business Plate No.:
+No. of Employees:
+Official Receipt No.:
+offiial Receipt Date:
+Payment Mode:
+DTI Registration No.
+Type of Business:
+FUsuant to the Revenue Code of this municipality, after payment of taxes, fees and charges and in compliance with the
+existing requirements, this Permit is hereby granted to the herein taxpayer.
+1351
+3
+36577072
+Mar. 20, 2025
+Annual
+3001739
+Sole Proprietorship
+UINE OF BUSINESS
+Republic of the Philippines
+Province of Batangas
+Municipality of Calatagan
+office of the Municipal Mayor
+Business Permit
+SEVIRINO CAUNTAY SALAZAR
+Balsa Inspection Fee
+Tourium Fee (Balsa)
+Service Fee
+SIBUNG'S FLOATING coTTAGE RENTAL
+Sanitary Permit
+BARANGAY 4, CALATAGAN, BATANGAS
+NOTES:
+oMER SHORT-TERM ACCOMMODATIONBasáness Clearance Fee (Category
+ACTIITIES, NEC
+Health Certificate
+KINDS OF FEE/TAX
+Balsa Emvironmental Fee
+Interest
+Miscellaneous Fee
+Documentary Stamp Tax
+Surcharge
+Fire inspection Fee (Local)
+Caling Fee (Group E)
+Annual inspection fee
+Business Tax Non Essential
+Permit Fee-Non Essentias
+4 Surrender this Permit upon retirement ef your Establshnent
+1. Ths Permit is only a privilege and eot a righ, subject torevocation and dosareof Business Etabsment for
+any violaton of existing Lzs and Ordinamcs and condtions set forth in the Permit.
+S. This pemit must be in conspicuous place in your estabishment.
+2. This Pemit ust be reeed on or before lanuany 20 of the foloaing years unless sooner revcked for cae.
+Falare to renew within the time required shal subject the Tarpayer toa surcharge of 25% of the orfginal
+amount.
+3. Your Business Estattshment is subject to fnal inspection on regulatory compliance
+GRAND TOTAL
+AMOUNT
+350.00
+1.500.00
+200.00
+150.00
+30.00
+200.00
+Business ID No.
+Valid Until
+Type of Application
+200.00
+Business TIN
+300.00
+Business Permit No.
+50.00
+7500
+Date ssued
+372.00
+573.10
+300.00
+120.00
+S041008-00061
+420-560-891-00000
+2025-0401008000-1206
+000
+236 28
+2025-03-20
+4,65638
+2025-12-31
+Renewal
+REMARISC
+PETER OLNVERM. PALACO
+Muniipal Myor
+Operation ol one (1) unt of
+Bala with C8CN CO1S-2025
